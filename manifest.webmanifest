@@ -1,0 +1,17 @@
+{
+  "name": "Diş Hekimi Barış Berkay Güldamlası | Kastamonu",
+  "short_name": "Dt. Berkay Güldamlası",
+  "description": "Kastamonu Merkez'de Diş Hekimi Barış Berkay Güldamlası kliniği. Tedavi hizmetleri, çalışma saatleri, adres ve online randevu.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111316",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
